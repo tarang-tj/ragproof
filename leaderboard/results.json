@@ -32,16 +32,16 @@
       "sha": "17e1f347d17fe144873b1201da91788898c639cd"
     },
     {
-      "model": "datasocietyco/bge-base-en-v1.5-course-recommender-v5",
-      "params": 109482240,
-      "rank": 6,
-      "sha": "2b069eed51ce7bc2beeaa7e3eea1a01c48ef3d29"
-    },
-    {
       "model": "sentence-transformers/all-MiniLM-L12-v2",
       "params": 33360512,
-      "rank": 7,
+      "rank": 6,
       "sha": "a50ef00143b4d5391434df20ae11632588ac25be"
+    },
+    {
+      "model": "datasocietyco/bge-base-en-v1.5-course-recommender-v5",
+      "params": 109482240,
+      "rank": 7,
+      "sha": "2b069eed51ce7bc2beeaa7e3eea1a01c48ef3d29"
     },
     {
       "model": "sentence-transformers/all-distilroberta-v1",
